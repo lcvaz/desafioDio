@@ -1,0 +1,14 @@
+C:\Users\lvaz\OneDrive - MK BR SA\Área de Trabalho\Cursor\teste\teste_em_C#\obj\Debug\net9.0\teste_em_c#.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lvaz\OneDrive - MK BR SA\Área de Trabalho\Cursor\teste\teste_em_C#\obj\Debug\net9.0\teste_em_c#.AssemblyInfoInputs.cache
+C:\Users\lvaz\OneDrive - MK BR SA\Área de Trabalho\Cursor\teste\teste_em_C#\obj\Debug\net9.0\teste_em_c#.AssemblyInfo.cs
+C:\Users\lvaz\OneDrive - MK BR SA\Área de Trabalho\Cursor\teste\teste_em_C#\obj\Debug\net9.0\teste_em_c#.csproj.CoreCompileInputs.cache
+C:\Users\lvaz\OneDrive - MK BR SA\Área de Trabalho\Cursor\teste\teste_em_C#\bin\Debug\net9.0\teste_em_c#.exe
+C:\Users\lvaz\OneDrive - MK BR SA\Área de Trabalho\Cursor\teste\teste_em_C#\bin\Debug\net9.0\teste_em_c#.deps.json
+C:\Users\lvaz\OneDrive - MK BR SA\Área de Trabalho\Cursor\teste\teste_em_C#\bin\Debug\net9.0\teste_em_c#.runtimeconfig.json
+C:\Users\lvaz\OneDrive - MK BR SA\Área de Trabalho\Cursor\teste\teste_em_C#\bin\Debug\net9.0\teste_em_c#.dll
+C:\Users\lvaz\OneDrive - MK BR SA\Área de Trabalho\Cursor\teste\teste_em_C#\bin\Debug\net9.0\teste_em_c#.pdb
+C:\Users\lvaz\OneDrive - MK BR SA\Área de Trabalho\Cursor\teste\teste_em_C#\obj\Debug\net9.0\teste_em_c#.dll
+C:\Users\lvaz\OneDrive - MK BR SA\Área de Trabalho\Cursor\teste\teste_em_C#\obj\Debug\net9.0\refint\teste_em_c#.dll
+C:\Users\lvaz\OneDrive - MK BR SA\Área de Trabalho\Cursor\teste\teste_em_C#\obj\Debug\net9.0\teste_em_c#.pdb
+C:\Users\lvaz\OneDrive - MK BR SA\Área de Trabalho\Cursor\teste\teste_em_C#\obj\Debug\net9.0\teste_em_c#.genruntimeconfig.cache
+C:\Users\lvaz\OneDrive - MK BR SA\Área de Trabalho\Cursor\teste\teste_em_C#\obj\Debug\net9.0\ref\teste_em_c#.dll

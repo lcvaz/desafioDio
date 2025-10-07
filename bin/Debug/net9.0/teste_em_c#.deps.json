@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "teste_em_c#/1.0.0": {
+        "runtime": {
+          "teste_em_c#.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "teste_em_c#/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
